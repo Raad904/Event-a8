@@ -4,10 +4,8 @@ A full-stack web application designed to connect people through social developme
 
 ## 🚀 Live Demo
 
-- **Live Website:** [Add Your Deployed Website URL]
-- **Frontend Repository:** [Add Your GitHub Repository URL]
-- **Backend Repository:** [Add Your Backend Repository URL]
-
+- **Live Website:** [https://event-a8.vercel.app/](https://event-a8.vercel.app/)
+- **Backend Repository:** [github.com/Raad904/Event-a8-server](github.com/Raad904/Event-a8-server)
 ## ✨ Features
 
 - **User Authentication:** Secure user registration and login using Better Auth.
